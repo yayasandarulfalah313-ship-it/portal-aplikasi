@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Aplikasi Saya</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🚀 Portal Aplikasi Saya</h1>
+            <p>Kumpulan link aplikasi yang telah dikembangkan</p>
+        </header>
+
+        <main>
+            <div id="appList" class="app-grid"></div>
+
+            <section class="add-section">
+                <h2>➕ Tambah Aplikasi Baru</h2>
+                <form id="addAppForm">
+                    <div class="form-group">
+                        <label for="appName">Nama Aplikasi</label>
+                        <input type="text" id="appName" placeholder="Contoh: APLIKASI KEUANGAN" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="appUrl">Link URL Aplikasi</label>
+                        <input type="url" id="appUrl" placeholder="https://..." required>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Simpan ke Koleksi</button>
+                </form>
+                <div class="reset-info">
+                    <button class="reset-btn" onclick="resetToDefault()">Kembalikan ke Data Default</button>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
